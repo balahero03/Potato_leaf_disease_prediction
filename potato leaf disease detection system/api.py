@@ -21,10 +21,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Configuration matching the original project
-MODEL_PATH = "federated_model.h5"
+# Refined Model Configuration
+MODEL_PATH = "better_potato_model.h5"
 IMG_SIZE = (224, 224)
-# Correct Alphabetical Class Mapping (E -> H -> L)
+
+# Labels for the refined model (Alphabetical local folders: Early, Healthy, Late)
 CLASS_NAMES = {
     0: "Potato Early Blight",
     1: "Potato Healthy",
@@ -32,9 +33,9 @@ CLASS_NAMES = {
 }
 
 DESCRIPTIONS = {
-    "Potato Early Blight": "Early blight is caused by the fungus Alternaria solani. It appears as small, dark spots on older leaves. Treat with fungicides and improve air circulation.",
-    "Potato Healthy": "Your potato leaf is healthy! No signs of fungal or water mold infection detected.",
-    "Potato Late Blight": "Late blight is a serious disease caused by Phytophthora infestans. It can destroy crops rapidly in wet weather. Immediate action with specialized fungicides is recommended."
+    "Potato Early Blight": "Refined Model Detection: Early blight detected. This is a common disease. Ensure crops are not moisture-stressed.",
+    "Potato Healthy": "Refined Model Detection: Your leaf is completely healthy! Keep up the good work.",
+    "Potato Late Blight": "Refined Model Detection: Late blight detected. This is aggressive! Use copper-based fungicides immediately."
 }
 
 # Global variable for model
