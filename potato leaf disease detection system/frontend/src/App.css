@@ -1,0 +1,19 @@
+.app-container {
+  min-height: 100vh;
+}
+
+.status-indicator.healthy {
+  background: #10b981;
+  box-shadow: 0 0 10px #10b981;
+}
+
+.status-indicator.diseased {
+  background: #ef4444;
+  box-shadow: 0 0 10px #ef4444;
+}
+
+.result-details strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark);
+}
